@@ -1,0 +1,706 @@
+{
+    "MaterialIcons": false,
+    "Variants": [
+        {
+            "Scale": 1,
+            "Height": 600,
+            "Width": 600
+        }
+    ],
+    "LayoutHeader": {
+        "Version": 5,
+        "DesignerScript": [
+            "'All variants script\nPW = 100%x \/3\nBW = (100%x - 40dip)\/3\ntvPages.Width = PW\ntvComponents.Width = PW\ntxtJson.Width = PW\ntvComponents.Left = tvPages.Right\ntxtJson.Left = tvComponents.Right\nbtnSave.Top = tvPages.Bottom\nbtnPreview.Top = tvPages.Bottom\nbtnPublish.Top = tvPages.Bottom\nbtnSave.Width = BW\nbtnPreview.Width = BW\nbtnPublish.Width = BW\nbtnPreview.Left = btnSave.Right + 10dip\nbtnPublish.Left = btnPreview.Right + 10dip",
+            "'Variant specific script: 600x600,scale=1\n"
+        ],
+        "GridSize": 10,
+        "ControlsHeaders": [
+            {
+                "JavaType": ".ButtonWrapper",
+                "DesignerType": "Button",
+                "Name": "btnPreview"
+            },
+            {
+                "JavaType": ".ButtonWrapper",
+                "DesignerType": "Button",
+                "Name": "btnPublish"
+            },
+            {
+                "JavaType": ".ButtonWrapper",
+                "DesignerType": "Button",
+                "Name": "btnSave"
+            },
+            {
+                "JavaType": ".PaneWrapper$ConcretePaneWrapper",
+                "DesignerType": "Pane",
+                "Name": "Main"
+            },
+            {
+                "JavaType": ".TreeViewWrapper",
+                "DesignerType": "TreeView",
+                "Name": "tvComponents"
+            },
+            {
+                "JavaType": ".TreeViewWrapper",
+                "DesignerType": "TreeView",
+                "Name": "tvPages"
+            },
+            {
+                "JavaType": ".TextInputControlWrapper$TextAreaWrapper",
+                "DesignerType": "TextArea",
+                "Name": "txtJson"
+            },
+            {
+                "JavaType": ".WebViewWrapper",
+                "DesignerType": "WebView",
+                "Name": "wbPreview"
+            }
+        ],
+        "Files": []
+    },
+    "Data": {
+        "parent": "",
+        "borderColor": {
+            "ValueType": 6,
+            "Value": "0xFF000000"
+        },
+        "drawable": {
+            "color": {
+                "ValueType": 6,
+                "Value": "0xFFF0F8FF"
+            },
+            "csType": "Dbasic.Designer.Drawable.ColorDrawable",
+            "colorKey": "-fx-background-color",
+            "type": "ColorDrawable"
+        },
+        "orientation": "INHERIT",
+        "visible": true,
+        ":kids": {
+            "0": {
+                "parent": "Main",
+                "borderColor": {
+                    "ValueType": 6,
+                    "Value": "0xFF000000"
+                },
+                "shadow": {
+                    "offsetX": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "offsetY": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "csType": "Dbasic.Designer.ShadowGrid",
+                    "stype": 0,
+                    "type": "",
+                    "radius": {
+                        "ValueType": 7,
+                        "Value": 10
+                    },
+                    "shadowColor": {
+                        "ValueType": 6,
+                        "Value": "0xFF000000"
+                    }
+                },
+                "vanchor": 0,
+                "type": ".TreeViewWrapper",
+                "enabled": true,
+                "variant0": {
+                    "top": 0,
+                    "left": 0,
+                    "hanchor": 0,
+                    "width": 180,
+                    "vanchor": 2,
+                    "height": 300
+                },
+                "cornerRadius": {
+                    "ValueType": 7,
+                    "Value": 0
+                },
+                "top": 199,
+                "borderWidth": {
+                    "ValueType": 7,
+                    "Value": 1
+                },
+                "alpha": {
+                    "ValueType": 7,
+                    "Value": 1
+                },
+                "hanchor": 0,
+                "eventName": "tvPages",
+                "tag": "",
+                "height": 300,
+                "drawable": {
+                    "color": {
+                        "ValueType": 6,
+                        "Value": "0xFFF0F8FF"
+                    },
+                    "csType": "Dbasic.Designer.Drawable.ColorDrawable",
+                    "colorKey": "-fx-base",
+                    "type": "ColorDrawable"
+                },
+                "visible": true,
+                "csType": "Dbasic.Designer.MetaTreeView",
+                "toolTip": "",
+                "javaType": ".TreeViewWrapper",
+                "contextMenu": "",
+                "left": 155,
+                "name": "tvPages",
+                "width": 300,
+                "extraCss": "",
+                "font": {
+                    "fontName": "DEFAULT",
+                    "csType": "Dbasic.Designer.FontGrid",
+                    "fontSize": {
+                        "ValueType": 7,
+                        "Value": 15
+                    },
+                    "bold": false,
+                    "type": "B4IFontWrapper",
+                    "italic": false
+                }
+            },
+            "1": {
+                "parent": "Main",
+                "borderColor": {
+                    "ValueType": 6,
+                    "Value": "0xFF000000"
+                },
+                "shadow": {
+                    "offsetX": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "offsetY": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "csType": "Dbasic.Designer.ShadowGrid",
+                    "stype": 0,
+                    "type": "",
+                    "radius": {
+                        "ValueType": 7,
+                        "Value": 10
+                    },
+                    "shadowColor": {
+                        "ValueType": 6,
+                        "Value": "0xFF000000"
+                    }
+                },
+                "vanchor": 0,
+                "type": ".TextInputControlWrapper$TextAreaWrapper",
+                "enabled": true,
+                "variant0": {
+                    "top": 0,
+                    "left": 360,
+                    "hanchor": 2,
+                    "width": 0,
+                    "vanchor": 2,
+                    "height": 300
+                },
+                "cornerRadius": {
+                    "ValueType": 7,
+                    "Value": 0
+                },
+                "top": 216,
+                "borderWidth": {
+                    "ValueType": 7,
+                    "Value": 0
+                },
+                "alpha": {
+                    "ValueType": 7,
+                    "Value": 1
+                },
+                "hanchor": 0,
+                "eventName": "txtJson",
+                "tag": "",
+                "text": "",
+                "wrapText": false,
+                "height": 100,
+                "drawable": {
+                    "color": {
+                        "ValueType": 6,
+                        "Value": "0xFFF0F8FF"
+                    },
+                    "csType": "Dbasic.Designer.Drawable.ColorDrawable",
+                    "colorKey": "-fx-base",
+                    "type": "ColorDrawable"
+                },
+                "visible": true,
+                "csType": "Dbasic.Designer.MetaTextArea",
+                "editable": true,
+                "toolTip": "",
+                "javaType": ".TextInputControlWrapper$TextAreaWrapper",
+                "contextMenu": "",
+                "left": 399,
+                "name": "txtJson",
+                "width": 100,
+                "extraCss": "",
+                "prompt": "JSON",
+                "font": {
+                    "fontName": "DEFAULT",
+                    "csType": "Dbasic.Designer.FontGrid",
+                    "fontSize": {
+                        "ValueType": 7,
+                        "Value": 15
+                    },
+                    "bold": false,
+                    "type": "B4IFontWrapper",
+                    "italic": false
+                }
+            },
+            "2": {
+                "parent": "Main",
+                "borderColor": {
+                    "ValueType": 6,
+                    "Value": "0xFF000000"
+                },
+                "shadow": {
+                    "offsetX": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "offsetY": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "csType": "Dbasic.Designer.ShadowGrid",
+                    "stype": 0,
+                    "type": "",
+                    "radius": {
+                        "ValueType": 7,
+                        "Value": 10
+                    },
+                    "shadowColor": {
+                        "ValueType": 6,
+                        "Value": "0xFF000000"
+                    }
+                },
+                "vanchor": 0,
+                "type": ".ButtonWrapper",
+                "enabled": true,
+                "variant0": {
+                    "top": 300,
+                    "left": 10,
+                    "hanchor": 0,
+                    "width": 160,
+                    "vanchor": 0,
+                    "height": 60
+                },
+                "cornerRadius": {
+                    "ValueType": 7,
+                    "Value": 0
+                },
+                "top": 105,
+                "borderWidth": {
+                    "ValueType": 7,
+                    "Value": 0
+                },
+                "alpha": {
+                    "ValueType": 7,
+                    "Value": 1
+                },
+                "hanchor": 0,
+                "eventName": "btnSave",
+                "tag": "",
+                "text": "Save",
+                "wrapText": false,
+                "height": 30,
+                "drawable": {
+                    "color": {
+                        "ValueType": 6,
+                        "Value": "0xFFF0F8FF"
+                    },
+                    "csType": "Dbasic.Designer.Drawable.ColorDrawable",
+                    "colorKey": "-fx-base",
+                    "type": "ColorDrawable"
+                },
+                "visible": true,
+                "csType": "Dbasic.Designer.MetaButton",
+                "fontAwesome": "",
+                "toolTip": "",
+                "textColor": {
+                    "ValueType": 6,
+                    "Value": "0xFFF0F8FF"
+                },
+                "javaType": ".ButtonWrapper",
+                "contextMenu": "",
+                "left": 327,
+                "materialIcons": "",
+                "name": "btnSave",
+                "width": 100,
+                "extraCss": "",
+                "alignment": "CENTER",
+                "font": {
+                    "fontName": "DEFAULT",
+                    "csType": "Dbasic.Designer.FontGrid",
+                    "fontSize": {
+                        "ValueType": 7,
+                        "Value": 14
+                    },
+                    "bold": false,
+                    "type": "B4IFontWrapper",
+                    "italic": false
+                }
+            },
+            "3": {
+                "parent": "Main",
+                "borderColor": {
+                    "ValueType": 6,
+                    "Value": "0xFF000000"
+                },
+                "shadow": {
+                    "offsetX": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "offsetY": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "csType": "Dbasic.Designer.ShadowGrid",
+                    "stype": 0,
+                    "type": "",
+                    "radius": {
+                        "ValueType": 7,
+                        "Value": 10
+                    },
+                    "shadowColor": {
+                        "ValueType": 6,
+                        "Value": "0xFF000000"
+                    }
+                },
+                "vanchor": 0,
+                "type": ".ButtonWrapper",
+                "enabled": true,
+                "variant0": {
+                    "top": 300,
+                    "left": 180,
+                    "hanchor": 0,
+                    "width": 160,
+                    "vanchor": 0,
+                    "height": 60
+                },
+                "cornerRadius": {
+                    "ValueType": 7,
+                    "Value": 0
+                },
+                "top": 105,
+                "borderWidth": {
+                    "ValueType": 7,
+                    "Value": 0
+                },
+                "alpha": {
+                    "ValueType": 7,
+                    "Value": 1
+                },
+                "hanchor": 0,
+                "eventName": "btnPreview",
+                "tag": "",
+                "text": "Preview",
+                "wrapText": false,
+                "height": 30,
+                "drawable": {
+                    "color": {
+                        "ValueType": 6,
+                        "Value": "0xFFF0F8FF"
+                    },
+                    "csType": "Dbasic.Designer.Drawable.ColorDrawable",
+                    "colorKey": "-fx-base",
+                    "type": "ColorDrawable"
+                },
+                "visible": true,
+                "csType": "Dbasic.Designer.MetaButton",
+                "fontAwesome": "",
+                "toolTip": "",
+                "textColor": {
+                    "ValueType": 6,
+                    "Value": "0xFFF0F8FF"
+                },
+                "javaType": ".ButtonWrapper",
+                "contextMenu": "",
+                "left": 327,
+                "materialIcons": "",
+                "name": "btnPreview",
+                "width": 100,
+                "extraCss": "",
+                "alignment": "CENTER",
+                "font": {
+                    "fontName": "DEFAULT",
+                    "csType": "Dbasic.Designer.FontGrid",
+                    "fontSize": {
+                        "ValueType": 7,
+                        "Value": 14
+                    },
+                    "bold": false,
+                    "type": "B4IFontWrapper",
+                    "italic": false
+                }
+            },
+            "4": {
+                "parent": "Main",
+                "borderColor": {
+                    "ValueType": 6,
+                    "Value": "0xFF000000"
+                },
+                "shadow": {
+                    "offsetX": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "offsetY": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "csType": "Dbasic.Designer.ShadowGrid",
+                    "stype": 0,
+                    "type": "",
+                    "radius": {
+                        "ValueType": 7,
+                        "Value": 10
+                    },
+                    "shadowColor": {
+                        "ValueType": 6,
+                        "Value": "0xFF000000"
+                    }
+                },
+                "vanchor": 0,
+                "type": ".ButtonWrapper",
+                "enabled": true,
+                "variant0": {
+                    "top": 300,
+                    "left": 350,
+                    "hanchor": 0,
+                    "width": 160,
+                    "vanchor": 0,
+                    "height": 60
+                },
+                "cornerRadius": {
+                    "ValueType": 7,
+                    "Value": 0
+                },
+                "top": 105,
+                "borderWidth": {
+                    "ValueType": 7,
+                    "Value": 0
+                },
+                "alpha": {
+                    "ValueType": 7,
+                    "Value": 1
+                },
+                "hanchor": 0,
+                "eventName": "btnPublish",
+                "tag": "",
+                "text": "Publish",
+                "wrapText": false,
+                "height": 30,
+                "drawable": {
+                    "color": {
+                        "ValueType": 6,
+                        "Value": "0xFFF0F8FF"
+                    },
+                    "csType": "Dbasic.Designer.Drawable.ColorDrawable",
+                    "colorKey": "-fx-base",
+                    "type": "ColorDrawable"
+                },
+                "visible": true,
+                "csType": "Dbasic.Designer.MetaButton",
+                "fontAwesome": "",
+                "toolTip": "",
+                "textColor": {
+                    "ValueType": 6,
+                    "Value": "0xFFF0F8FF"
+                },
+                "javaType": ".ButtonWrapper",
+                "contextMenu": "",
+                "left": 327,
+                "materialIcons": "",
+                "name": "btnPublish",
+                "width": 100,
+                "extraCss": "",
+                "alignment": "CENTER",
+                "font": {
+                    "fontName": "DEFAULT",
+                    "csType": "Dbasic.Designer.FontGrid",
+                    "fontSize": {
+                        "ValueType": 7,
+                        "Value": 14
+                    },
+                    "bold": false,
+                    "type": "B4IFontWrapper",
+                    "italic": false
+                }
+            },
+            "5": {
+                "parent": "Main",
+                "visible": true,
+                "shadow": {
+                    "offsetX": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "offsetY": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "csType": "Dbasic.Designer.ShadowGrid",
+                    "stype": 0,
+                    "type": "",
+                    "radius": {
+                        "ValueType": 7,
+                        "Value": 10
+                    },
+                    "shadowColor": {
+                        "ValueType": 6,
+                        "Value": "0xFF000000"
+                    }
+                },
+                "csType": "Dbasic.Designer.MetaWebView",
+                "vanchor": 0,
+                "type": ".WebViewWrapper",
+                "enabled": true,
+                "variant0": {
+                    "top": 0,
+                    "left": 0,
+                    "hanchor": 2,
+                    "width": 0,
+                    "vanchor": 1,
+                    "height": 240
+                },
+                "javaType": ".WebViewWrapper",
+                "top": 249,
+                "left": 604,
+                "alpha": {
+                    "ValueType": 7,
+                    "Value": 1
+                },
+                "hanchor": 0,
+                "name": "wbPreview",
+                "width": 300,
+                "eventName": "wbPreview",
+                "extraCss": "",
+                "tag": "",
+                "height": 300
+            },
+            "6": {
+                "parent": "Main",
+                "borderColor": {
+                    "ValueType": 6,
+                    "Value": "0xFF000000"
+                },
+                "shadow": {
+                    "offsetX": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "offsetY": {
+                        "ValueType": 7,
+                        "Value": 0
+                    },
+                    "csType": "Dbasic.Designer.ShadowGrid",
+                    "stype": 0,
+                    "type": "",
+                    "radius": {
+                        "ValueType": 7,
+                        "Value": 10
+                    },
+                    "shadowColor": {
+                        "ValueType": 6,
+                        "Value": "0xFF000000"
+                    }
+                },
+                "vanchor": 0,
+                "type": ".TreeViewWrapper",
+                "enabled": true,
+                "variant0": {
+                    "top": 0,
+                    "left": 180,
+                    "hanchor": 0,
+                    "width": 180,
+                    "vanchor": 2,
+                    "height": 300
+                },
+                "cornerRadius": {
+                    "ValueType": 7,
+                    "Value": 0
+                },
+                "top": 199,
+                "borderWidth": {
+                    "ValueType": 7,
+                    "Value": 1
+                },
+                "alpha": {
+                    "ValueType": 7,
+                    "Value": 1
+                },
+                "hanchor": 0,
+                "eventName": "tvComponents",
+                "tag": "",
+                "height": 300,
+                "drawable": {
+                    "color": {
+                        "ValueType": 6,
+                        "Value": "0xFFF0F8FF"
+                    },
+                    "csType": "Dbasic.Designer.Drawable.ColorDrawable",
+                    "colorKey": "-fx-base",
+                    "type": "ColorDrawable"
+                },
+                "visible": true,
+                "csType": "Dbasic.Designer.MetaTreeView",
+                "toolTip": "",
+                "javaType": ".TreeViewWrapper",
+                "contextMenu": "",
+                "left": 155,
+                "name": "tvComponents",
+                "width": 300,
+                "extraCss": "",
+                "font": {
+                    "fontName": "DEFAULT",
+                    "csType": "Dbasic.Designer.FontGrid",
+                    "fontSize": {
+                        "ValueType": 7,
+                        "Value": 15
+                    },
+                    "bold": false,
+                    "type": "B4IFontWrapper",
+                    "italic": false
+                }
+            }
+        },
+        "csType": "Dbasic.Designer.MetaMain",
+        "handleResizeEvent": true,
+        "type": ".PaneWrapper$ConcretePaneWrapper",
+        "title": "CMS Visual Builder",
+        "enabled": true,
+        "variant0": {
+            "top": 0,
+            "left": 0,
+            "hanchor": 0,
+            "width": 200,
+            "vanchor": 0,
+            "height": 200
+        },
+        "cornerRadius": {
+            "ValueType": 7,
+            "Value": 0
+        },
+        "javaType": ".PaneWrapper$ConcretePaneWrapper",
+        "duration": 0,
+        "file": "",
+        "borderWidth": {
+            "ValueType": 7,
+            "Value": 0
+        },
+        "alpha": {
+            "ValueType": 7,
+            "Value": 1
+        },
+        "name": "Main",
+        "eventName": "MainForm",
+        "extraCss": "",
+        "tag": ""
+    },
+    "FontAwesome": false
+}

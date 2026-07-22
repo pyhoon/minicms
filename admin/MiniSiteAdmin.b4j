@@ -2,19 +2,28 @@
 Build1=Default,b4j.minisiteadmin
 File1=BuilderLayout.bjl
 FileGroup1=Default Group
-Group=Default Group
+Group=App
 Library1=jcore
 Library2=jfx
 Library3=json
 Library4=minihtml
+Library5=minijs
+Library6=jokhttputils2
 Module1=AdminMain
-Module2=|relative|..\src\PageResolver
+Module2=|relative|..\src\ComponentFactory
+Module3=MH
+Module4=|relative|..\src\PageResolver
 NumberOfFiles=1
-NumberOfLibraries=4
-NumberOfModules=2
+NumberOfLibraries=6
+NumberOfModules=4
 Version=10.5
 @EndOfDesignText@
 'MiniSite Admin B4J
+#Region  Macros
+	#Macro: Title, GitHub Desktop, ide://run?file=%COMSPEC%&Args=/c&Args=github&Args=..\..\
+	#Macro: After Save, Sync Layouts, ide://run?File=%ADDITIONAL%\..\B4X\JsonLayouts.jar&Args=%PROJECT%&Args=%PROJECT_NAME%
+	#Macro: Title, JsonLayouts folder, ide://run?File=%WINDIR%\explorer.exe&Args=%PROJECT%\JsonLayouts
+#End Region
 #Region Project Attributes
     #MainFormWidth: 900
     #MainFormHeight: 600

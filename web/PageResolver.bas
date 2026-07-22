@@ -1,5 +1,5 @@
 ﻿B4J=true
-Group=Default Group
+Group=Helper
 ModulesStructureVersion=1
 Type=Class
 Version=10.5

@@ -8,27 +8,22 @@ Library4=jsql
 Library5=minihtml
 Library6=webapiutils
 Library7=minijs
-Module1=|relative|src\AdminHandler
-Module10=|relative|src\PublicHandler
-Module2=|relative|src\AdminPanelHandler
-Module3=|relative|src\CacheManager
-Module4=|relative|src\ComponentFactory
-Module5=|relative|src\Database
+Module1=AdminHandler
+Module10=PublicHandler
+Module2=AdminPanelHandler
+Module3=CacheManager
+Module4=ComponentFactory
+Module5=Database
 Module6=MC
 Module7=MH
-Module8=|relative|src\PageBuilder
-Module9=|relative|src\PageResolver
+Module8=PageBuilder
+Module9=PageResolver
 NumberOfFiles=0
 NumberOfLibraries=7
 NumberOfModules=10
 Version=10.5
 @EndOfDesignText@
 'MiniCMS B4J Project
-#Region  Macros
-#Macro: Title, GitHub Desktop, ide://run?file=%COMSPEC%&Args=/c&Args=github&Args=..\..\
-#Macro: After Save, Sync Layouts, ide://run?File=%ADDITIONAL%\..\B4X\JsonLayouts.jar&Args=%PROJECT%&Args=%PROJECT_NAME%
-#Macro: Title, JsonLayouts folder, ide://run?File=%WINDIR%\explorer.exe&Args=%PROJECT%\JsonLayouts
-#End Region
 #AdditionalJar: sqlite-jdbc-3.7.2
 Sub Process_Globals
     Public App As EndsMeet

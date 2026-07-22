@@ -1,5 +1,5 @@
 ﻿B4J=true
-Group=Default Group
+Group=App
 ModulesStructureVersion=1
 Type=Class
 Version=10.5
@@ -10,6 +10,7 @@ Sub Class_Globals
     Private fx As JFX
     Private frm As Form
     Private tvPages As TreeView
+	Private tvComponents As TreeView
     Private txtJson As TextArea
     Private wbPreview As WebView
     Private btnSave As Button
@@ -87,6 +88,7 @@ Private Sub btnPreview_Click
     ' Render to WebView or save to temp file
     Dim html As String = page.build
     ' ... show in WebView
+	wbPreview.LoadHtml(html)
 End Sub
 
 Private Sub btnSave_Click

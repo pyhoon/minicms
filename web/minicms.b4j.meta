@@ -31,6 +31,6 @@ ModuleClosedNodes6=
 ModuleClosedNodes7=
 ModuleClosedNodes8=
 ModuleClosedNodes9=
-NavigationStack=PageBuilder,BuildPage,31,0,Database,UpdatePage,148,0,Database,CreateTables,85,0,PageResolver,ResolveComponent,54,0,PageResolver,BuildNavbar,80,0,PageResolver,ResolvePage,17,6,Database,Initialize,7,0,Database,GetSamplePageJson,244,3,Main,AppStart,81,0,Main,Process_Globals,7,0
+NavigationStack=PageBuilder,BuildPage,31,0,Database,UpdatePage,148,0,Database,CreateTables,85,0,PageResolver,ResolveComponent,54,0,PageResolver,BuildNavbar,80,0,PageResolver,ResolvePage,17,6,Database,Initialize,7,0,Database,GetSamplePageJson,244,3,Main,AppStart,81,0,Main,Process_Globals,7,0,AdminHandler,Handle,11,0
 SelectedBuild=0
 VisibleModules=5,9,10,4,1,8,3

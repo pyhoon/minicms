@@ -1,0 +1,27 @@
+﻿Build1=Default,b4a.minisitemobile
+Group=Default Group
+Library1=core
+Library2=json
+ManifestCode=
+NumberOfFiles=0
+NumberOfLibraries=2
+NumberOfModules=0
+Version=13.5
+@EndOfDesignText@
+'MiniSite Admin B4A
+#Region Project Attributes
+    #ApplicationLabel: MiniSite Admin
+    #VersionCode: 1
+    #VersionName: 1.0
+    #SupportedOrientations: portrait
+#End Region
+
+Sub Process_Globals
+End Sub
+
+Sub Globals
+End Sub
+
+Sub Activity_Create(FirstTime As Boolean)
+    'Activity.LoadLayout("MobileMain")
+End Sub

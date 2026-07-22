@@ -1,0 +1,115 @@
+﻿AppType=StandardJava
+Build1=Default,b4j.minisite
+Group=App
+Library1=endsmeet
+Library2=jcore
+Library3=json
+Library4=jsql
+Library5=minihtml
+Library6=webapiutils
+Library7=minijs
+Module1=|relative|src\AdminHandler
+Module10=|relative|src\PublicHandler
+Module2=|relative|src\AdminPanelHandler
+Module3=|relative|src\CacheManager
+Module4=|relative|src\ComponentFactory
+Module5=|relative|src\Database
+Module6=MC
+Module7=MH
+Module8=|relative|src\PageBuilder
+Module9=|relative|src\PageResolver
+NumberOfFiles=0
+NumberOfLibraries=7
+NumberOfModules=10
+Version=10.5
+@EndOfDesignText@
+'MiniCMS B4J Project
+#Region  Macros
+#Macro: Title, GitHub Desktop, ide://run?file=%COMSPEC%&Args=/c&Args=github&Args=..\..\
+#Macro: After Save, Sync Layouts, ide://run?File=%ADDITIONAL%\..\B4X\JsonLayouts.jar&Args=%PROJECT%&Args=%PROJECT_NAME%
+#Macro: Title, JsonLayouts folder, ide://run?File=%WINDIR%\explorer.exe&Args=%PROJECT%\JsonLayouts
+#End Region
+#AdditionalJar: sqlite-jdbc-3.7.2
+Sub Process_Globals
+    Public App As EndsMeet
+	Public DB As Database
+	Public Config As Map
+	Public Cache As CacheManager
+	Public Builder As PageBuilder
+	Public Resolver As PageResolver
+	Public Components As ComponentFactory
+End Sub
+' <link>Open in browser|http://127.0.0.1:51042</link>
+' <link>Donate|https://paypal.me/aeric80/</link> | <link>Forum|https://www.b4x.com/android/forum/threads/web-project-template-pakai-server-v6.169224/</link> | <link>GitHub|https://github.com/pyhoon/pakai-server-b4j</link>
+Sub AppStart (Args() As String)
+    App.Initialize
+	Config.Initialize
+'	DB.Initialize(File.DirApp)
+'	Cache.Initialize(App.ctx)
+'	Builder.Initialize
+'	Resolver.Initialize
+	
+	'Configure server
+	App.Port = 51042
+    
+	'Static files handler
+	App.staticfiles.Folder = File.Combine(File.DirApp, "www")
+
+    'Public site handlers
+    'srv.AddHandler("/", "PublicHandler", App)
+    'srv.AddHandler("/:slug", "PublicHandler", App)
+	App.Get("", "PublicHandler")
+
+    'Admin API handlers
+    'srv.AddHandler("/api/pages", "AdminHandler", App)
+    'srv.AddHandler("/api/pages/:id", "AdminHandler", App)
+    'srv.AddHandler("/api/components", "AdminHandler", App)
+    'srv.AddHandler("/api/templates", "AdminHandler", App)
+    'srv.AddHandler("/api/media", "AdminHandler", App)
+	App.Rest("/api/pages", "AdminHandler")
+	App.Rest("/api/pages/*", "AdminHandler")
+	App.Rest("/api/components", "AdminHandler")
+	App.Rest("/api/templates", "AdminHandler")
+	App.Rest("/api/media", "AdminHandler")
+	
+	'Admin panel (served as HTML)
+    'srv.AddHandler("/admin/*", "AdminPanelHandler", App)
+	App.Rest("/admin/*", "AdminPanelHandler")
+	
+	 'Default configuration
+    Config.Put("server_port", 51042)
+    Config.Put("db_path", File.Combine(File.DirApp, "data"))
+    Config.Put("static_path", File.Combine(File.DirApp, "www"))
+    Config.Put("upload_path", File.Combine(File.DirApp, "data/uploads"))
+    'Config.Put("cache_enabled", True)
+    Config.Put("cache_enabled", False)
+    Config.Put("default_template", "default")
+    Config.Put("site_title", "MiniCMS")
+    Config.Put("bootstrap_cdn", "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css")
+    Config.Put("htmx_cdn", "https://unpkg.com/htmx.org@2.0.8")
+
+	'Initialize subsystems
+    DB.Initialize(Config.Get("db_path"))
+    Builder.Initialize
+    Resolver.Initialize
+    Components.Initialize
+    Cache.Initialize(App.ctx)
+
+    'Store in context
+    App.ctx.Put("config", Config)
+    App.ctx.Put("db", DB)
+    App.ctx.Put("builder", Builder)
+    App.ctx.Put("components", Components)
+    App.ctx.Put("resolver", Resolver)
+    App.ctx.Put("cache", Cache)
+
+	App.Start
+	App.LogStartupMessage
+	'App.ctx.Put("VERSION", APP_VERSION)
+	'Log($"App version: ${APP_VERSION}"$)
+	Log($"Open the following URL from your web browser"$)
+	Log(App.ServerUrl)
+	Log($"MiniCMS server started at ${App.ServerUrl}"$)
+    Log($"Admin panel: ${App.ServerUrl}/admin"$)
+	StartMessageLoop
+End Sub

@@ -1,0 +1,32 @@
+﻿AppType=JavaFX
+Build1=Default,b4j.minisiteadmin
+File1=BuilderLayout.bjl
+FileGroup1=Default Group
+Group=Default Group
+Library1=jcore
+Library2=jfx
+Library3=json
+Library4=minihtml
+Module1=AdminMain
+Module2=|relative|..\src\PageResolver
+NumberOfFiles=1
+NumberOfLibraries=4
+NumberOfModules=2
+Version=10.5
+@EndOfDesignText@
+'MiniSite Admin B4J
+#Region Project Attributes
+    #MainFormWidth: 900
+    #MainFormHeight: 600
+#End Region
+
+Sub Process_Globals
+	
+End Sub
+
+Sub AppStart (Form1 As Form, Args() As String)
+    Dim admin As AdminMain
+    admin.Initialize(Form1)
+    admin.Show
+    'StartMessageLoop
+End Sub

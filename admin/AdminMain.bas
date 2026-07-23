@@ -57,14 +57,14 @@ Private Sub LoadComponentPalette
     Dim root As TreeItem = tvComponents.Root
     
     Dim layout As TreeItem
-    layout.Initialize("Layout", Null)
+    layout.Initialize("Layout", "Layout")
     layout.Children.Add(CreateTreeItem("Container"))
     layout.Children.Add(CreateTreeItem("Row"))
     layout.Children.Add(CreateTreeItem("Column"))
     root.Children.Add(layout)
     
     Dim content As TreeItem
-    content.Initialize("Content", Null)
+    content.Initialize("Content", "Content")
     content.Children.Add(CreateTreeItem("Hero"))
     content.Children.Add(CreateTreeItem("Text Block"))
     content.Children.Add(CreateTreeItem("Image"))
@@ -72,7 +72,7 @@ Private Sub LoadComponentPalette
     root.Children.Add(content)
     
     Dim forms As TreeItem
-    forms.Initialize("Forms", Null)
+    forms.Initialize("Forms", "Forms")
     forms.Children.Add(CreateTreeItem("Contact Form"))
     forms.Children.Add(CreateTreeItem("Login Form"))
     root.Children.Add(forms)
